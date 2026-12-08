@@ -50,6 +50,7 @@ project:
 website:
   title: "HMI · Mathematics"
   description: "A personal mathematical notebook on stochastic analysis, computation and applications."
+  site-url: "https://hugomi.github.io"
   favicon: assets/logo/mark.svg
   search: false
   navbar:
