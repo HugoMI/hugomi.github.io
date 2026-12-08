@@ -1,0 +1,17 @@
+[
+  {
+    "listing": "/philosophy.html",
+    "items": [
+      "/notes/conditional-expectation.html",
+      "/projects/index.html",
+      "/research/index.html",
+      "/teaching.html"
+    ]
+  },
+  {
+    "listing": "/notes/index.html",
+    "items": [
+      "/notes/conditional-expectation.html"
+    ]
+  }
+]

@@ -1,0 +1,310 @@
+[
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "For questions about my research, teaching or professional work, contact me on LinkedIn.\n\nYou can also find me on GitHub."
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Can a linear map stretch some directions and leave others fixed? Starting with a question like this gives an abstract definition somewhere to land."
+  },
+  {
+    "objectID": "teaching.html#linear-algebra-ii-at-eth-zürich",
+    "href": "teaching.html#linear-algebra-ii-at-eth-zürich",
+    "title": "Teaching",
+    "section": "Linear Algebra II at ETH Zürich",
+    "text": "Linear Algebra II at ETH Zürich\nIn spring 2026 I led exercise sessions and marked homework for mathematics and physics undergraduates. One question ties together several topics from the course. When can we choose a basis in which a linear map acts by scaling each coordinate? Eigenvectors give candidate directions, and normal forms describe what happens when there are too few independent eigenvectors to form a basis."
+  },
+  {
+    "objectID": "teaching.html#mathematics-tutoring-at-unam",
+    "href": "teaching.html#mathematics-tutoring-at-unam",
+    "title": "Teaching",
+    "section": "Mathematics tutoring at UNAM",
+    "text": "Mathematics tutoring at UNAM\nIn 2020 I tutored first- and second-year students in the Faculty of Sciences. They came from actuarial science, mathematics and computer science, bringing questions from calculus, linear algebra, probability and ordinary differential equations."
+  },
+  {
+    "objectID": "teaching.html#a-worked-example",
+    "href": "teaching.html#a-worked-example",
+    "title": "Teaching",
+    "section": "A worked example",
+    "text": "A worked example\nSuppose someone rolls a fair die and tells you only whether the number is in the lower or upper half. What is the average roll given that information? This note works through both possible reports and connects the calculation to the definition. Conditional expectation"
+  },
+  {
+    "objectID": "philosophy.html",
+    "href": "philosophy.html",
+    "title": "Philosophy",
+    "section": "",
+    "text": "What makes a piece of mathematics worth doing, and what do we owe the next person who tries to understand it?\nPersonal scientific credo"
+  },
+  {
+    "objectID": "philosophy.html#intellectual-cycle",
+    "href": "philosophy.html#intellectual-cycle",
+    "title": "Philosophy",
+    "section": "The continuous intellectual cycle",
+    "text": "The continuous intellectual cycle\n\n    \n    The continuous intellectual cycle\n    Mathematics is at the centre. Clockwise arrows lead from Knowledge at the top to Discovery on the right, Application at the bottom, Transmission on the left, and back to Knowledge. Each node links to its explanation.\n                            Mathematics      \n        \n          I\n          \n  \n\n          Knowledge\n        \n            \n        \n          II\n          \n  \n\n          Discovery\n        \n            \n        \n          III\n          \n  \n\n          Application\n        \n            \n        \n          IV\n          \n  \n\n          Transmission\n        \n      Four ways to enter mathematical work. Each symbol links to its principle.\nKnowledge gives discovery a foundation. A conjecture can open a possibility for application, and trying to apply it can expose a new mathematical question. Transmission makes that question available to someone else. A reader can check an argument, find a counterexample or use it to build a different theory.\nThe cycle illustrates the mutual reinforcement of these principles, not a prescribed sequence. Mathematical activity may begin with any of them, and the relationships between them are multidirectional."
+  },
+  {
+    "objectID": "philosophy.html#knowledge",
+    "href": "philosophy.html#knowledge",
+    "title": "Philosophy",
+    "section": "\n  \nIKnowledge — Understanding",
+    "text": "IKnowledge — Understanding\nDeveloping rigorous theoretical foundations and understanding the structures underlying phenomena.\nWhen an argument works, I want to know which assumption is doing the work. Finding the first example where a hypothesis fails often tells me more about a theorem than another successful application.\nThe nested squares suggest layers of abstraction. In Mathematical Notes, I work from a concrete example towards the definition that explains it."
+  },
+  {
+    "objectID": "philosophy.html#discovery",
+    "href": "philosophy.html#discovery",
+    "title": "Philosophy",
+    "section": "\n  \nIIDiscovery — Exploration",
+    "text": "IIDiscovery — Exploration\nInvestigating mathematical questions through abstraction, reasoning and computation.\nA few simulated paths can suggest a conjecture. A hand calculation can show what the simulation concealed. Moving between the two helps me turn a pattern into a question precise enough to answer.\nThe nested diamonds give a familiar square a different orientation. In Research, changing what an observer can see leads me to ask different questions about the same stochastic process."
+  },
+  {
+    "objectID": "philosophy.html#application",
+    "href": "philosophy.html#application",
+    "title": "Philosophy",
+    "section": "\n  \nIIIApplication — Transformation",
+    "text": "IIIApplication — Transformation\nTranslating and transferring mathematical knowledge into practical scientific and technological solutions.\nBefore choosing a model, I try to name the observable quantity, the decision it will inform and the cost of being wrong. These details can change which mathematical question is worth asking.\nThe parallel stepped paths suggest the passage from a theoretical quantity to something one can compute. In Projects, a question about the law of a path becomes a choice of which features of a time series to compare."
+  },
+  {
+    "objectID": "philosophy.html#transmission",
+    "href": "philosophy.html#transmission",
+    "title": "Philosophy",
+    "section": "\n  \nIVTransmission — Contribution",
+    "text": "IVTransmission — Contribution\nPreserving, communicating and sharing knowledge for the benefit of others.\nA derivation is easier to pass on when it includes the step that first caused trouble. I try to write down that step, give a small example and leave enough information for another reader to check the calculation.\nThe four outward connections suggest that an idea can reach readers who will use it in different ways. Teaching draws on my experience with students at UNAM and ETH Zürich. The conditional expectation note puts this principle into practice."
+  },
+  {
+    "objectID": "philosophy.html#contributions-by-principle",
+    "href": "philosophy.html#contributions-by-principle",
+    "title": "Philosophy",
+    "section": "Contributions by principle",
+    "text": "Contributions by principle\nShow contributions for All principlesKnowledgeDiscoveryApplicationTransmission\n\n\n\n  Conditional expectation\n\n  Generating long financial time series\n\n  Finite-state paths\n\n  Generative models for finite-state processes\n\n  The fractional Laplacian\n\n\nNo matching items\n\nNo contributions match this principle yet."
+  },
+  {
+    "objectID": "philosophy.html#in-tlilli-in-tlapalli",
+    "href": "philosophy.html#in-tlilli-in-tlapalli",
+    "title": "Philosophy",
+    "section": "In tlilli, in tlapalli",
+    "text": "In tlilli, in tlapalli\nThe black ink, the red paint. The Nahuatl expression evokes the practice of writing and painting manuscripts through which knowledge could be recorded and shared. The University of Oregon’s Online Nahuatl Dictionary documents its association with writing. Read the dictionary entry.\nI use the expression as a reminder that how an idea is recorded matters to the people who inherit it. It is a cultural inspiration for this site. The four principles and their cycle are my own contemporary interpretation of scientific work.\nThe Geometry of Identity traces these ideas through the site’s stone-inspired mosaics, colours and four geometric symbols."
+  },
+  {
+    "objectID": "notes/index.html",
+    "href": "notes/index.html",
+    "title": "Mathematical Notes",
+    "section": "",
+    "text": "A place to work through a definition, ask what its assumptions buy us, and test it on an example small enough to calculate by hand."
+  },
+  {
+    "objectID": "notes/index.html#notes",
+    "href": "notes/index.html#notes",
+    "title": "Mathematical Notes",
+    "section": "Notes",
+    "text": "Notes\n\n\n\n\n\nConditional expectation\n\n\n\nWhat information survives when you know which group an outcome belongs to, but cannot see the outcome itself?\n\n\n\n\n\n\n\n\nNo matching items\n\n\nIn tlilli, in tlapalli · The black ink, the red paint."
+  },
+  {
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research",
+    "section": "",
+    "text": "How does an estimate of a hidden system change when a new observation arrives?"
+  },
+  {
+    "objectID": "research/index.html#stochastic-analysis",
+    "href": "research/index.html#stochastic-analysis",
+    "title": "Research",
+    "section": "Stochastic analysis",
+    "text": "Stochastic analysis\nI am interested in stochastic filtering, where the object of interest is the conditional distribution of a hidden state given the observations so far. For example, a sensor may report noisy readings even when the state we want to understand takes just a few distinct values.\nSequential inference asks how to update an estimate as data arrive. Stochastic control adds a decision to the picture. An action taken today can change the state, the cost, and the information available tomorrow."
+  },
+  {
+    "objectID": "research/index.html#masters-work",
+    "href": "research/index.html#masters-work",
+    "title": "Research",
+    "section": "Master’s work",
+    "text": "Master’s work\n\nGenerative models for finite-state processes\n      \n  \nPrimary principle: Discovery      \n  \nComplementary principle: Application\nTwo processes can spend half their time in each of two states, yet one may switch every minute while the other stays put for hours. In my MSc thesis at ETH Zürich, I used an input-output neural jump ODE to estimate the probabilities of the next state from irregular observations and used those estimates to generate paths.\nOn a finite grid of times, a precise condition connects prediction to generation. If the model gives the correct next-state probabilities after every history the reference process can reach, it recovers the joint distribution on that grid. For approximate probabilities, the thesis bounds the discrepancy in total variation by the accumulated one-step errors. Explore the computational experiments\nNeural Jump ODEs as a Generative Model for Finite-State Stochastic Processes. ETH Zürich, December 2025. Supervised by Josef Teichmann and Florian Ofenheimer-Krach. Download the master’s thesis (PDF, English)"
+  },
+  {
+    "objectID": "research/index.html#bachelors-work",
+    "href": "research/index.html#bachelors-work",
+    "title": "Research",
+    "section": "Bachelor’s work",
+    "text": "Bachelor’s work\n\nThe fractional Laplacian\n      \n  \nPrimary principle: Knowledge      \n  \nComplementary principle: Discovery\nA walker that can make long jumps gives a concrete reason for a diffusion equation to be nonlocal. In my UNAM thesis, I start with such a walk and formally pass to a continuum limit. The resulting fractional diffusion equation describes how the density at one point depends on values far away.\nThe thesis follows the same operator through singular integrals, Fourier multipliers and the heat semigroup. It also explains the probabilistic connection. With the usual normalization, the negative fractional Laplacian is the generator of an isotropic stable Lévy process.\nEl laplaciano fraccionario: teoría y aplicaciones (The Fractional Laplacian: Theory and Applications). Facultad de Ciencias, UNAM, 2023. Supervised by Luis Fernando López Ríos. Download the bachelor’s thesis (PDF, Spanish)"
+  },
+  {
+    "objectID": "research/index.html#publication",
+    "href": "research/index.html#publication",
+    "title": "Research",
+    "section": "Publication",
+    "text": "Publication\nHugo Martínez Ibarra (2025). “Comparative Study of Two Generative AI Models for Long Time-Series Generation.” The Journal of Financial Data Science, 7(1), 36–53. Journal article (DOI) · Abstract at ETH Zürich · How the models were compared"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Understanding the structures underlying our world.",
+    "section": "",
+    "text": "Mathematics · Computation · Applications\n\n\nApplied mathematics, stochastic analysis and scientific exploration.\n\nExplore research View CV\n\n\n\n\n  \n    \n    \n  \n  Mitla-inspired geometry4 × 4\n\n\n\n\n\n  \n    \n    \n    Stochastic filtering, sequential inference and the mathematics of uncertainty.\n  \n  \n    \n    \n    How closely can a model reproduce the behaviour of stock prices or the timing of a change of state?\n  \n  \n    \n    \n    Definitions, worked examples and short explorations in probability.\n  \n  \n    \n    \n    Linear algebra at ETH Zürich, mathematics tutoring at UNAM and a worked example in probability.\n  \n\n\n\n\n      \n        \n  \nI\n        \n        Understanding\n        Look for the structure that makes a result hold.\n        Mathematical Notes\n            \n        \n  \nII\n        \n        Exploration\n        Move between conjectures, examples and computation.\n        Research\n            \n        \n  \nIII\n        \n        Transformation\n        Carry a mathematical idea into a scientific problem.\n        Projects\n            \n        \n  \nIV\n        \n        Contribution\n        Write so that someone else can reconstruct the reasoning.\n        Teaching\n      \n\n\nIn tlilli, in tlapalli\nThe black ink, the red paint.\n\nExplore the intellectual cycle\n\nHugo Martínez Ibarra · Mathematics"
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Understanding the structures underlying our world.",
+    "section": "",
+    "text": "Stochastic filtering, sequential inference and the mathematics of uncertainty.\n  \n  \n    \n    \n    How closely can a model reproduce the behaviour of stock prices or the timing of a change of state?\n  \n  \n    \n    \n    Definitions, worked examples and short explorations in probability.\n  \n  \n    \n    \n    Linear algebra at ETH Zürich, mathematics tutoring at UNAM and a worked example in probability."
+  },
+  {
+    "objectID": "index.html#four-intellectual-principles",
+    "href": "index.html#four-intellectual-principles",
+    "title": "Understanding the structures underlying our world.",
+    "section": "",
+    "text": "I\n        \n        Understanding\n        Look for the structure that makes a result hold.\n        Mathematical Notes\n            \n        \n  \nII\n        \n        Exploration\n        Move between conjectures, examples and computation.\n        Research\n            \n        \n  \nIII\n        \n        Transformation\n        Carry a mathematical idea into a scientific problem.\n        Projects\n            \n        \n  \nIV\n        \n        Contribution\n        Write so that someone else can reconstruct the reasoning.\n        Teaching\n      \n\n\nIn tlilli, in tlapalli\nThe black ink, the red paint.\n\nExplore the intellectual cycle\n\nHugo Martínez Ibarra · Mathematics"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I’m Hugo Martínez Ibarra, a Mexican mathematician interested in how partial observations can tell us something about a system we cannot see directly."
+  },
+  {
+    "objectID": "about.html#from-engineering-to-probability",
+    "href": "about.html#from-engineering-to-probability",
+    "title": "About",
+    "section": "From engineering to probability",
+    "text": "From engineering to probability\nAt the Universidad Nacional Autónoma de México (UNAM), I first studied chemical engineering. For a project on ethylene oxide production, I had to choose and calibrate a thermodynamic model. Choosing the equations was as much a part of the problem as solving them.\nI returned to UNAM for a degree in mathematics. In my bachelor’s thesis, I followed a random walk that can jump across many sites in one step. Its connection to the fractional Laplacian gave me a way to approach a differential equation through probability. During my MSc in Applied Mathematics at ETH Zürich, I studied a different question about paths. If we see a system only occasionally, how much of its behaviour can we reconstruct between observations? Read about both theses"
+  },
+  {
+    "objectID": "about.html#work-with-data",
+    "href": "about.html#work-with-data",
+    "title": "About",
+    "section": "Work with data",
+    "text": "Work with data\nAt Deloitte Mexico, I helped establish a data analytics centre for transaction services in Spanish-speaking Latin America. I analysed financial and accounting records across more than 130 due-diligence engagements. Using Python and Excel to automate recurring preparation steps gave the team more time to examine the transactions themselves.\nI have also taught mathematics in both Mexico City and Zürich. Teaching · Curriculum vitae"
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Two modelling problems with a shared question. What should it mean for two collections of paths to look alike?"
+  },
+  {
+    "objectID": "projects/index.html#generating-long-financial-time-series",
+    "href": "projects/index.html#generating-long-financial-time-series",
+    "title": "Projects",
+    "section": "Generating long financial time series",
+    "text": "Generating long financial time series\n      \n  \nPrimary principle: Application      \n  \nComplementary principle: Discovery\nShuffle a series of daily returns and every individual return survives, but a turbulent week can disappear. This was the evaluation problem behind my semester project at ETH Zürich. How could I tell whether a generator had learned the order and persistence of market movements?\nI studied a conditional Wasserstein GAN that uses path signatures to summarise an ordered sequence. My journal article compared it with TransFusion, a transformer-based diffusion model, and with a GARCH volatility benchmark. I evaluated the statistical behaviour of synthetic stock-price series longer than 700 time steps. In those experiments the signature-based model best reproduced several observed features of the data. Publication details"
+  },
+  {
+    "objectID": "projects/index.html#finite-state-paths",
+    "href": "projects/index.html#finite-state-paths",
+    "title": "Projects",
+    "section": "Finite-state paths",
+    "text": "Finite-state paths\n      \n  \nPrimary principle: Discovery      \n  \nComplementary principle: Application\nI tested the same generative procedure on two systems with just two states. In an alternating renewal process, the time since the last switch helps predict the next one. In the second experiment, the observable was the sign of Brownian motion. Its history carries information about future signs, even though each observation records only which side of zero the path occupies.\nI used Monte Carlo simulation for the renewal process and a particle filter for the Brownian example. To check the generated paths, I compared pairs of states at different times and measured how often the state persisted. The Brownian example also tested the limits of the method, since its sign process falls outside the path-regularity assumptions of the convergence result. Master’s thesis and mathematical results"
+  },
+  {
+    "objectID": "notes/conditional-expectation.html",
+    "href": "notes/conditional-expectation.html",
+    "title": "Conditional expectation",
+    "section": "",
+    "text": "Primary principle: Knowledge      \n  \nComplementary principle: Transmission"
+  },
+  {
+    "objectID": "notes/conditional-expectation.html#start-with-the-information",
+    "href": "notes/conditional-expectation.html#start-with-the-information",
+    "title": "Conditional expectation",
+    "section": "Start with the information",
+    "text": "Start with the information\nLet \\((\\Omega,\\mathcal F,\\mathbb P)\\) be a probability space. Assume \\(X\\) is real-valued and integrable, so \\(\\mathbb E[|X|]&lt;\\infty\\). A sub-\\(\\sigma\\)-algebra \\(\\mathcal G\\subseteq\\mathcal F\\) represents the events we can distinguish from the information available.\nA conditional expectation of \\(X\\) given \\(\\mathcal G\\) is an integrable, \\(\\mathcal G\\)-measurable random variable \\(Y\\) such that, for every \\(A\\in\\mathcal G\\),\n\\[\n\\int_A Y\\,d\\mathbb P=\\int_A X\\,d\\mathbb P.\n\\]\nMeasurability says that the observed information determines \\(Y\\). The integral identity says that the prediction preserves the total contribution of \\(X\\) on each observable event. Together these properties determine \\(Y\\) up to equality almost surely. We write \\(Y=\\mathbb E[X\\mid\\mathcal G]\\)."
+  },
+  {
+    "objectID": "notes/conditional-expectation.html#the-die-behind-the-screen",
+    "href": "notes/conditional-expectation.html#the-die-behind-the-screen",
+    "title": "Conditional expectation",
+    "section": "The die behind the screen",
+    "text": "The die behind the screen\nTake \\(\\Omega=\\{1,2,3,4,5,6\\}\\) with all subsets measurable and each outcome of probability \\(1/6\\). Let \\(X(\\omega)=\\omega\\). Write \\(L=\\{1,2,3\\}\\) and \\(H=\\{4,5,6\\}\\). The observation reveals which group occurred, giving \\(\\mathcal G=\\{\\varnothing,L,H,\\Omega\\}\\).\n\nPredictions for a fair die after observing its group.\n\n\nObserved event\nPossible rolls\nConditional mean\n\n\n\n\nLower half\n1, 2, 3\n2\n\n\nUpper half\n4, 5, 6\n5\n\n\n\nThe answer is a random variable. It takes the value \\(2\\) on \\(L\\) and \\(5\\) on \\(H\\). To check the defining identity on \\(L\\), compute\n\\[\n\\int_L Y\\,d\\mathbb P = 2\\cdot\\tfrac{3}{6}\n= \\tfrac{1+2+3}{6} = \\int_L X\\,d\\mathbb P.\n\\]\nThe same calculation on \\(H\\) gives \\(5/2\\) on each side. Adding the two identities verifies the condition on \\(\\Omega\\), and both integrals on the empty set are zero."
+  },
+  {
+    "objectID": "notes/conditional-expectation.html#change-what-is-visible",
+    "href": "notes/conditional-expectation.html#change-what-is-visible",
+    "title": "Conditional expectation",
+    "section": "Change what is visible",
+    "text": "Change what is visible\nIf the screen hides even the group, the prediction is the constant \\(7/2\\). If the screen is removed, the prediction is the roll itself. The die has the same distribution in all three experiments. What changes is the collection of events the observer can distinguish.\nAll mathematical notes"
+  },
+  {
+    "objectID": "design.html",
+    "href": "design.html",
+    "title": "The Geometry of Identity",
+    "section": "",
+    "text": "At the upper left of the homepage mosaic, a line enters a square, turns and winds towards its centre. Look for the same line near the lower right and you will find it turned upside down. This is where my Mexican heritage and my work in mathematics meet on the page. The grecas of Mitla inspired the line. A mathematical question shaped the composition around it. How much variety can a few paths and a quarter turn produce?"
+  },
+  {
+    "objectID": "design.html#two-readings-of-one-mosaic",
+    "href": "design.html#two-readings-of-one-mosaic",
+    "title": "The Geometry of Identity",
+    "section": "Two readings of one mosaic",
+    "text": "Two readings of one mosaic\n\n  \n    \n    \n      Mexican Geometric Modernism\n      In light mode, a block of pink interrupts a run of earth colours. I use these changes of pace to suggest the creative pleasure of trying a new idea.\n      \n        Warm cream\n        Limestone\n        Deep teal\n        Ochre\n        Mexican pink\n        Carmine\n        Ink\n        Muted grey\n      \n    \n  \n  \n    \n    \n      Obsidian and Turquoise\n      In dark mode, the ground recedes and the eye can follow a single stroke. I associate this quieter view with contemplation and the close reading of an argument.\n      \n        Obsidian\n        Parchment\n        Turquoise\n        Muted gold\n        Muted pink\n        Warm copper\n        Jade\n        Pale sage\n        Panel green\n        Border green"
+  },
+  {
+    "objectID": "design.html#stone-pigment-and-the-colour-plane",
+    "href": "design.html#stone-pigment-and-the-colour-plane",
+    "title": "The Geometry of Identity",
+    "section": "Stone, pigment and the colour plane",
+    "text": "Stone, pigment and the colour plane\nAt Mitla in Oaxaca, geometric bands called grecas run along the walls of Zapotec buildings. Archaeologist Nelly M. Robles García describes different ways of making them. In some friezes, small fitted stones form each turn. Elsewhere a larger block carries a whole stretch of carving. What I take from this Mesoamerican architecture is the relationship between a small unit and a larger design. The paths on this site are contemporary drawings made for its square grid. INAH’s account of Mitla\nMexican modernism offers another way to compose with simple forms. In Luis Barragán’s Gilardi House, a yellow passage frames a blue wall at the pool. In the Torres de Satélite, Barragán and artist Mathias Goeritz composed a public sculpture from five triangular prisms. On a much smaller scale, the solid fields on the homepage let a change of colour mark the passage from one kind of mathematical work to another. Gilardi House · Torres de Satélite\nI chose limestone and ochre for the warmth of pale stone and earth pigment. Obsidian suggested the dark ground, while jade and turquoise suggested strokes that would remain distinct against it. These material names describe how I chose the screen colours."
+  },
+  {
+    "objectID": "design.html#four-ways-to-read-a-mark",
+    "href": "design.html#four-ways-to-read-a-mark",
+    "title": "The Geometry of Identity",
+    "section": "Four ways to read a mark",
+    "text": "Four ways to read a mark\nI use one geometric mark for each part of my scientific practice. Its outline stays the same when the theme changes, so a reader can recognise the section by shape as well as by colour.\n\n\n  \nIKnowledge — Understanding\nThe nested squares share a centre. I read them from the outside in, like successive definitions bringing a question into focus. Deep teal gives the mark weight on cream, and turquoise keeps its fine inner square visible on obsidian. Mathematical Notes · Knowledge in the credo\n\n\n\n  \nIIDiscovery — Exploration\nThe nested diamonds set a familiar square on its point. That shift of perspective is what I look for in a research question. Ochre catches the eye in the light palette. Muted gold picks out the same shape in the dark. Research · Discovery in the credo\n\n\n\n  \nIIIApplication — Transformation\nTwo stepped parallel paths turn together. I think of following a mathematical model alongside its computation, checking at each step that one still answers to the other. Mexican pink gives those steps energy, and muted pink carries that association into dark mode. Projects · Application in the credo\n\n\n\n  \nIVTransmission — Contribution\nFour connections lead from one centre to different corners. A proof can travel that way when readers take it into their own work. I chose carmine and warm copper for the warmth I want an explanation to extend to its reader. Teaching · Transmission in the credo"
+  },
+  {
+    "objectID": "design.html#mosaic-construction",
+    "href": "design.html#mosaic-construction",
+    "title": "The Geometry of Identity",
+    "section": "How the mosaic is built",
+    "text": "How the mosaic is built\nEach drawing is a \\(384\\times384\\) square made of sixteen \\(96\\times96\\) tiles. The two files use the same five paths, named key, terrace, turn, return and fold. The first tile uses this SVG path for key.\nM-6 78H15V15H81V63H34V34H62V47H49\nThe pen starts at \\((-6,78)\\), just outside the tile. Each H moves it to a new horizontal coordinate and each V to a new vertical coordinate. A ten-unit stroke gives the line its width. The square boundary clips the overhang, so the line appears to enter from the edge.\nNumber the rows and columns from 1 to 4, starting at the upper left. For row \\(r\\) and column \\(c\\), let \\(a=(48,48)\\) be the local centre and \\(t=(96(c-1),96(r-1))\\) the tile’s offset. One clockwise quarter turn acts on a displacement by \\(R(x,y)=(-y,x)\\) in SVG coordinates, where \\(y\\) increases downwards. A point \\(p\\) on the chosen path lands at\n\\[\np' = t + a + R^k(p-a).\n\\]\nHere \\(k\\) is the quarter-turn count recorded for that tile. Four turns bring every point back, so \\(R^{k+4}=R^k\\). Turn counts add modulo four. This is a rotational symmetry of the square boundary. Within that boundary an asymmetric path can look quite different after a single turn.\nRepetition also appears in the colour of the dark ground. Tiles with \\((r+c)\\bmod 2=0\\) share one green, and the others share a second. The ground therefore repeats every two tiles along a row or column. Each SVG records the path, turn and stroke colour separately for each tile. For example, the key in row 4, column 3 is the first tile’s path after two quarter turns.\n\n  Inspect a tile\n  \n    Choose a tile in the two mosaics\n    Row 1234\n    Column 1234\n  \n  \n    \n      Light tile\n      Dark tile"
+  },
+  {
+    "objectID": "design.html#ink-paint-and-transmission",
+    "href": "design.html#ink-paint-and-transmission",
+    "title": "The Geometry of Identity",
+    "section": "Ink, paint and transmission",
+    "text": "Ink, paint and transmission\nIn tlilli, in tlapalli — the black ink, the red paint — is a Nahuatl expression attested as a metaphor for writings, including painted manuscripts. I chose it because a mark can carry knowledge to someone who never met its author. On this site the four marks give that thought a practical form. A reader can follow a question from a definition to an experiment, then carry what they learned into an explanation of their own. The four principles are my personal reading of scientific work. Nahuatl Dictionary · The continuous intellectual cycle"
+  },
+  {
+    "objectID": "design.html#references-and-acknowledgements",
+    "href": "design.html#references-and-acknowledgements",
+    "title": "The Geometry of Identity",
+    "section": "References and acknowledgements",
+    "text": "References and acknowledgements\n\nNelly M. Robles García, Centro INAH Oaxaca. Stone assembly and relief carving in the friezes of Mitla. An Examination of Mitla’s Architecture\nBarragan Foundation. The architectural archive documents the gallery and pool at Gilardi House and the collaboration with Goeritz at Ciudad Satélite. Gilardi House · Torres de Satélite\nUniversity of Oregon, Online Nahuatl Dictionary. The headword includes manuscript attestations and their scholarly translations. In tlilli in tlapalli\nEric W. Weisstein, MathWorld, on the rotation group of a square, and the W3C specification for the drawing commands used here. Group · SVG paths\n\nThe two mosaics and four principle marks are original vector drawings from this website. The tile viewer enlarges details of those same drawings."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum vitae",
+    "section": "",
+    "text": "Hugo Martínez Ibarra · Applied mathematics, stochastic processes and computation.\nDownload CV (PDF)"
+  },
+  {
+    "objectID": "cv.html#qualifications",
+    "href": "cv.html#qualifications",
+    "title": "Curriculum vitae",
+    "section": "Qualifications",
+    "text": "Qualifications\n\nMSc in Applied Mathematics\n\nETH Zürich · Awarded September 2026\n\nBSc in Mathematics, with honours\n\nUNAM · Awarded August 2023\n\nBSc in Chemical Engineering, with honours\n\nUNAM · Awarded March 2017"
+  },
+  {
+    "objectID": "cv.html#theses",
+    "href": "cv.html#theses",
+    "title": "Curriculum vitae",
+    "section": "Theses",
+    "text": "Theses\n\nDownload the master’s thesis (PDF, English) — Generating paths of finite-state stochastic processes. ETH Zürich, 2025.\nDownload the bachelor’s thesis (PDF, Spanish) — Analytical and probabilistic descriptions of the fractional Laplacian. UNAM, 2023."
+  },
+  {
+    "objectID": "cv.html#experience",
+    "href": "cv.html#experience",
+    "title": "Curriculum vitae",
+    "section": "Experience",
+    "text": "Experience\nMy CV includes financial due diligence work at Deloitte Mexico, mathematics teaching in Mexico City and Zürich, and a publication on synthetic financial time series. Professional background · Teaching · Publication"
+  }
+]
