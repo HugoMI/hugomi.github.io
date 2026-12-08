@@ -1,0 +1,98 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - about.qmd
+    - research/index.qmd
+    - projects/index.qmd
+    - notes/index.qmd
+    - notes/conditional-expectation.qmd
+    - philosophy.qmd
+    - design.qmd
+    - teaching.qmd
+    - cv.qmd
+    - contact.qmd
+  # The ./ prefix anchors resources at the project root in Quarto's glob syntax.
+  resources:
+    - ./assets/geometry/moon.svg
+    - ./assets/geometry/sun.svg
+    - ./assets/geometry/mosaic-dark.svg
+    - ./assets/geometry/mosaic-light.svg
+    - ./assets/geometry/notes.svg
+    - ./assets/geometry/projects.svg
+    - ./assets/geometry/research.svg
+    - ./assets/geometry/teaching.svg
+    - ./assets/principles/application.svg
+    - ./assets/principles/discovery.svg
+    - ./assets/principles/knowledge.svg
+    - ./assets/principles/transmission.svg
+    - ./assets/principle-filter.js
+    - ./assets/mosaic-inspector.js
+    - ./assets/logo/greca.svg
+    - ./assets/logo/mark.svg
+    - ./assets/vendor/SOURCES.md
+    - ./assets/vendor/fonts/OFL-jetbrainsmono.txt
+    - ./assets/vendor/fonts/OFL-sourcesans3.txt
+    - ./assets/vendor/fonts/OFL-stixtwotext.txt
+    - ./assets/vendor/fonts/jetbrains-mono.woff2
+    - ./assets/vendor/fonts/source-sans-3.woff2
+    - ./assets/vendor/fonts/stix-two-text.woff2
+    - ./assets/vendor/fonts/stix-two-text-italic.woff2
+    - ./assets/vendor/mathjax/LICENSE
+    - ./assets/vendor/mathjax/tex-svg.js
+    - ./assets/vendor/mathjax/a11y/assistive-mml.js
+    - ./assets/vendor/mathjax/ui/menu.js
+    - ./documents/public-cv.pdf
+    - ./documents/masters-thesis.pdf
+    - ./documents/bachelors-thesis.pdf
+
+website:
+  title: "HMI · Mathematics"
+  description: "A personal mathematical notebook on stochastic analysis, computation and applications."
+  favicon: assets/logo/mark.svg
+  search: false
+  navbar:
+    title: HMI
+    background: light
+    right:
+      - about.qmd
+      - research/index.qmd
+      - projects/index.qmd
+      - text: Notes
+        href: notes/index.qmd
+      - teaching.qmd
+      - philosophy.qmd
+      - text: CV
+        href: cv.qmd
+  page-footer:
+    left: "[HMI](index.qmd) · Mathematics"
+    right:
+      - contact.qmd
+      - text: "Design & Inspiration"
+        href: design.qmd
+
+lang: en
+filters:
+  - filters/principles.lua
+format:
+  html:
+    theme:
+      light: [default, themes/modernism.scss]
+      dark: [default, themes/obsidian.scss]
+    respect-user-color-scheme: false
+    css: styles.css
+    template-partials:
+      - templates/title-block.html
+    html-math-method:
+      method: mathjax
+      url: /assets/vendor/mathjax/tex-svg.js
+    variables:
+      # Suppress the template's legacy remote ES6 polyfill; the math method
+      # above still supplies Pandoc's MathJax script.
+      mathjax: false
+    page-layout: article
+    toc: false
+    anchor-sections: false
+    smooth-scroll: false
+    link-external-newwindow: false

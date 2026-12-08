@@ -1,0 +1,46 @@
+[
+  {
+    "id": "knowledge",
+    "numeral": "I",
+    "name": "Knowledge",
+    "subtitle": "Understanding",
+    "section": "Mathematical Notes",
+    "destination": "notes/index.qmd",
+    "description": "Developing rigorous theoretical foundations and understanding the structures underlying phenomena.",
+    "summary": "Look for the structure that makes a result hold.",
+    "asset": "assets/principles/knowledge.svg"
+  },
+  {
+    "id": "discovery",
+    "numeral": "II",
+    "name": "Discovery",
+    "subtitle": "Exploration",
+    "section": "Research",
+    "destination": "research/index.qmd",
+    "description": "Investigating mathematical questions through abstraction, reasoning and computation.",
+    "summary": "Move between conjectures, examples and computation.",
+    "asset": "assets/principles/discovery.svg"
+  },
+  {
+    "id": "application",
+    "numeral": "III",
+    "name": "Application",
+    "subtitle": "Transformation",
+    "section": "Projects",
+    "destination": "projects/index.qmd",
+    "description": "Translating and transferring mathematical knowledge into practical scientific and technological solutions.",
+    "summary": "Carry a mathematical idea into a scientific problem.",
+    "asset": "assets/principles/application.svg"
+  },
+  {
+    "id": "transmission",
+    "numeral": "IV",
+    "name": "Transmission",
+    "subtitle": "Contribution",
+    "section": "Teaching",
+    "destination": "teaching.qmd",
+    "description": "Preserving, communicating and sharing knowledge for the benefit of others.",
+    "summary": "Write so that someone else can reconstruct the reasoning.",
+    "asset": "assets/principles/transmission.svg"
+  }
+]

@@ -1,0 +1,34 @@
+/*-- scss:defaults --*/
+@import "palettes";
+$cream: map-get($modernism, paper);
+$teal: map-get($modernism, principle-knowledge);
+$pink: map-get($modernism, principle-application);
+$ochre: map-get($modernism, principle-discovery);
+$carmine: map-get($modernism, principle-transmission);
+$limestone: map-get($modernism, rule);
+$muted: map-get($modernism, subtle);
+$ink: map-get($modernism, ink);
+$body-bg: $cream;
+$body-color: $ink;
+$link-color: $teal;
+$border-color: $limestone;
+$navbar-bg: $cream;
+$navbar-fg: $ink;
+$navbar-hl: $teal;
+$font-family-sans-serif: "Source Sans 3", "Segoe UI", sans-serif;
+$font-family-monospace: "JetBrains Mono", Consolas, monospace;
+$headings-font-family: "STIX Two Text", Georgia, serif;
+
+/*-- scss:rules --*/
+:root {
+  @include palette-tokens($modernism);
+  --accent: #{$teal};
+  --philosophy: #{$carmine};
+  --button-bg: #{$teal};
+  --button-ink: #{$cream};
+  --discovery-ink: #986515;
+  --on-principle: #FFFFFF;
+  --on-discovery: #302820;
+  --motto-bg: #{$carmine};
+  --motto-fg: #{$cream};
+}

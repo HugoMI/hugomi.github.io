@@ -1,0 +1,72 @@
+---
+title: Philosophy
+description: "Four personal principles for doing, applying and sharing mathematics."
+listing:
+  id: contributions
+  contents: [./notes/conditional-expectation.qmd, ./research/index.qmd, ./projects/index.qmd, ./teaching.qmd]
+  template: templates/contributions.ejs.md
+  sort: title
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {.lede}
+What makes a piece of mathematics worth doing, and what do we owe the next person who tries to understand it?
+:::
+
+[Personal scientific credo]{.editor-note}
+
+## The continuous intellectual cycle {#intellectual-cycle}
+
+::: {.cycle-figure}
+:::
+
+Knowledge gives discovery a foundation. A conjecture can open a possibility for application, and trying to apply it can expose a new mathematical question. Transmission makes that question available to someone else. A reader can check an argument, find a counterexample or use it to build a different theory.
+
+The cycle illustrates the mutual reinforcement of these principles, not a prescribed sequence. Mathematical activity may begin with any of them, and the relationships between them are multidirectional.
+
+## Knowledge — Understanding {#knowledge .credo-principle}
+
+When an argument works, I want to know which assumption is doing the work. Finding the first example where a hypothesis fails often tells me more about a theorem than another successful application.
+
+The nested squares suggest layers of abstraction. In [Mathematical Notes](notes/index.qmd), I work from a concrete example towards the definition that explains it.
+
+## Discovery — Exploration {#discovery .credo-principle}
+
+A few simulated paths can suggest a conjecture. A hand calculation can show what the simulation concealed. Moving between the two helps me turn a pattern into a question precise enough to answer.
+
+The nested diamonds give a familiar square a different orientation. In [Research](research/index.qmd), changing what an observer can see leads me to ask different questions about the same stochastic process.
+
+## Application — Transformation {#application .credo-principle}
+
+Before choosing a model, I try to name the observable quantity, the decision it will inform and the cost of being wrong. These details can change which mathematical question is worth asking.
+
+The parallel stepped paths suggest the passage from a theoretical quantity to something one can compute. In [Projects](projects/index.qmd), a question about the law of a path becomes a choice of which features of a time series to compare.
+
+## Transmission — Contribution {#transmission .credo-principle}
+
+A derivation is easier to pass on when it includes the step that first caused trouble. I try to write down that step, give a small example and leave enough information for another reader to check the calculation.
+
+The four outward connections suggest that an idea can reach readers who will use it in different ways. [Teaching](teaching.qmd) draws on my experience with students at UNAM and ETH Zürich. The [conditional expectation note](notes/conditional-expectation.qmd) puts this principle into practice.
+
+## Contributions by principle
+
+::: {.principle-filter}
+:::
+
+::: {#contributions}
+:::
+
+```{=html}
+<p class="no-principle-matches" role="status" hidden>No contributions match this principle yet.</p>
+<script src="assets/principle-filter.js" defer></script>
+```
+
+## [In tlilli, in tlapalli]{lang="nah"}
+
+*The black ink, the red paint.* The Nahuatl expression evokes the practice of writing and painting manuscripts through which knowledge could be recorded and shared. The University of Oregon’s Online Nahuatl Dictionary documents its association with writing. [Read the dictionary entry](https://nahuatl.wired-humanities.org/content/tlilli-tlapalli).
+
+I use the expression as a reminder that how an idea is recorded matters to the people who inherit it. It is a cultural inspiration for this site. The four principles and their cycle are my own contemporary interpretation of scientific work.
+
+[The Geometry of Identity](design.qmd) traces these ideas through the site's stone-inspired mosaics, colours and four geometric symbols.
+

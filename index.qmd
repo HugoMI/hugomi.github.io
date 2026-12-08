@@ -1,0 +1,75 @@
+---
+pagetitle: "{{< var owner.name >}}"
+page-layout: full
+description: "Applied mathematics, stochastic analysis and scientific exploration."
+---
+
+::: {.home}
+::: {.hero}
+::: {.hero-copy}
+[Mathematics · Computation · Applications]{.eyebrow}
+
+# Understanding the structures underlying *our world.* {.hero-title .unlisted}
+
+[Applied mathematics, stochastic analysis and scientific exploration.]{.hero-deck}
+
+::: {.hero-actions}
+[Explore research](research/index.qmd){.action .primary data-principle="discovery"} [View CV](cv.qmd){.action .secondary}
+:::
+:::
+
+```{=html}
+<figure class="print">
+  <div class="print-frame" aria-hidden="true">
+    <img class="print-light" src="assets/geometry/mosaic-light.svg" width="384" height="384" alt="">
+    <img class="print-dark" src="assets/geometry/mosaic-dark.svg" width="384" height="384" alt="">
+  </div>
+  <figcaption><span>Mitla-inspired geometry</span><span>4 × 4</span></figcaption>
+</figure>
+```
+:::
+
+## Selected work {.ruled .unlisted}
+
+```{=html}
+<div class="work-grid">
+  <a class="work-card research" data-principle="discovery" href="research/index.html">
+    <span class="card-art" aria-hidden="true"></span>
+    <h3>Research</h3>
+    <p>Stochastic filtering, sequential inference and the mathematics of uncertainty.</p>
+  </a>
+  <a class="work-card projects" data-principle="application" href="projects/index.html">
+    <span class="card-art" aria-hidden="true"></span>
+    <h3>Projects</h3>
+    <p>How closely can a model reproduce the behaviour of stock prices or the timing of a change of state?</p>
+  </a>
+  <a class="work-card notes" data-principle="knowledge" href="notes/index.html">
+    <span class="card-art" aria-hidden="true"></span>
+    <h3>Mathematical Notes</h3>
+    <p>Definitions, worked examples and short explorations in probability.</p>
+  </a>
+  <a class="work-card teaching" data-principle="transmission" href="teaching.html">
+    <span class="card-art" aria-hidden="true"></span>
+    <h3>Teaching</h3>
+    <p>Linear algebra at ETH Zürich, mathematics tutoring at UNAM and a worked example in probability.</p>
+  </a>
+</div>
+```
+
+## Four intellectual principles {.ruled .unlisted}
+
+::: {.principle-overview}
+:::
+
+::: {.motto-band}
+::: {}
+[In tlilli, in tlapalli]{lang="nah" .motto}
+
+The black ink, the red paint.
+:::
+
+[Explore the intellectual cycle](philosophy.qmd#intellectual-cycle)
+:::
+
+[{{< var owner.name >}} · Mathematics]{.signature}
+:::

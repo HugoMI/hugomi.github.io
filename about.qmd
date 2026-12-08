@@ -1,0 +1,20 @@
+---
+title: About
+description: "Mathematical training in Mexico and Switzerland, and a perspective shaped by data analytics."
+---
+
+::: {.lede}
+I’m {{< var owner.name >}}, a Mexican mathematician interested in how partial observations can tell us something about a system we cannot see directly.
+:::
+
+## From engineering to probability
+
+At the Universidad Nacional Autónoma de México (UNAM), I first studied chemical engineering. For a project on ethylene oxide production, I had to choose and calibrate a thermodynamic model. Choosing the equations was as much a part of the problem as solving them.
+
+I returned to UNAM for a degree in mathematics. In my bachelor’s thesis, I followed a random walk that can jump across many sites in one step. Its connection to the fractional Laplacian gave me a way to approach a differential equation through probability. During my MSc in Applied Mathematics at ETH Zürich, I studied a different question about paths. If we see a system only occasionally, how much of its behaviour can we reconstruct between observations? [Read about both theses](research/index.qmd)
+
+## Work with data
+
+At Deloitte Mexico, I helped establish a data analytics centre for transaction services in Spanish-speaking Latin America. I analysed financial and accounting records across more than 130 due-diligence engagements. Using Python and Excel to automate recurring preparation steps gave the team more time to examine the transactions themselves.
+
+I have also taught mathematics in both Mexico City and Zürich. [Teaching](teaching.qmd) · [Curriculum vitae](cv.qmd)

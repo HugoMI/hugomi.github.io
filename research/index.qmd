@@ -1,0 +1,47 @@
+---
+title: Research
+principle-entries:
+  - anchor: generative-models-for-finite-state-processes
+    title: Generative models for finite-state processes
+    principles: [discovery, application]
+  - anchor: the-fractional-laplacian
+    title: The fractional Laplacian
+    principles: [knowledge, discovery]
+description: "Interests in stochastic filtering, sequential inference and stochastic control."
+---
+
+::: {.lede}
+How does an estimate of a hidden system change when a new observation arrives?
+:::
+
+## Stochastic analysis
+
+I am interested in **stochastic filtering**, where the object of interest is the conditional distribution of a hidden state given the observations so far. For example, a sensor may report noisy readings even when the state we want to understand takes just a few distinct values.
+
+**Sequential inference** asks how to update an estimate as data arrive. **Stochastic control** adds a decision to the picture. An action taken today can change the state, the cost, and the information available tomorrow.
+
+## Master’s work
+
+::: {.contribution-heading entry="generative-models-for-finite-state-processes" level="3"}
+:::
+
+Two processes can spend half their time in each of two states, yet one may switch every minute while the other stays put for hours. In my MSc thesis at ETH Zürich, I used an input-output neural jump ODE to estimate the probabilities of the next state from irregular observations and used those estimates to generate paths.
+
+On a finite grid of times, a precise condition connects prediction to generation. If the model gives the correct next-state probabilities after every history the reference process can reach, it recovers the joint distribution on that grid. For approximate probabilities, the thesis bounds the discrepancy in total variation by the accumulated one-step errors. [Explore the computational experiments](../projects/index.qmd#finite-state-paths)
+
+*Neural Jump ODEs as a Generative Model for Finite-State Stochastic Processes.* ETH Zürich, December 2025. Supervised by Josef Teichmann and Florian Ofenheimer-Krach. [Download the master’s thesis (PDF, English)](../documents/masters-thesis.pdf){download="Hugo-Martinez-Ibarra-Masters-Thesis.pdf"}
+
+## Bachelor’s work
+
+::: {.contribution-heading entry="the-fractional-laplacian" level="3"}
+:::
+
+A walker that can make long jumps gives a concrete reason for a diffusion equation to be nonlocal. In my UNAM thesis, I start with such a walk and formally pass to a continuum limit. The resulting fractional diffusion equation describes how the density at one point depends on values far away.
+
+The thesis follows the same operator through singular integrals, Fourier multipliers and the heat semigroup. It also explains the probabilistic connection. With the usual normalization, the negative fractional Laplacian is the generator of an isotropic stable Lévy process.
+
+*[El laplaciano fraccionario: teoría y aplicaciones]{lang="es"}* (*The Fractional Laplacian: Theory and Applications*). Facultad de Ciencias, UNAM, 2023. Supervised by Luis Fernando López Ríos. [Download the bachelor’s thesis (PDF, Spanish)](../documents/bachelors-thesis.pdf){download="Hugo-Martinez-Ibarra-Bachelors-Thesis.pdf"}
+
+## Publication {#publication}
+
+Hugo Martínez Ibarra (2025). “Comparative Study of Two Generative AI Models for Long Time-Series Generation.” *The Journal of Financial Data Science*, 7(1), 36–53. [Journal article (DOI)](https://doi.org/10.3905/jfds.2024.1.179) · [Abstract at ETH Zürich](https://www.research-collection.ethz.ch/items/5a735593-2d29-4754-a7ac-44a3b9a5923d) · [How the models were compared](../projects/index.qmd#generating-long-financial-time-series)

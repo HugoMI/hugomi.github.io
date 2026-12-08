@@ -1,0 +1,130 @@
+---
+title: The Geometry of Identity
+subtitle: Mathematics, Mexican heritage and the visual language of this website.
+---
+
+At the upper left of the homepage mosaic, a line enters a square, turns and winds towards its centre. Look for the same line near the lower right and you will find it turned upside down. This is where my Mexican heritage and my work in mathematics meet on the page. The grecas of Mitla inspired the line. A mathematical question shaped the composition around it. How much variety can a few paths and a quarter turn produce?
+
+## Two readings of one mosaic
+
+```{=html}
+<div class="palette-pair">
+  <figure class="palette-study palette-light">
+    <img id="study-light" src="assets/geometry/mosaic-light.svg" width="384" height="384" alt="Sixteen squares of teal, ochre, pink, limestone, carmine and cream carry stepped paths that turn across the grid.">
+    <figcaption>
+      <h3>Mexican Geometric Modernism</h3>
+      <p>In light mode, a block of pink interrupts a run of earth colours. I use these changes of pace to suggest the creative pleasure of trying a new idea.</p>
+      <ul class="colour-key" aria-label="Light theme palette">
+        <li style="--sample:var(--paper)">Warm cream</li>
+        <li style="--sample:var(--rule)">Limestone</li>
+        <li style="--sample:var(--principle-knowledge)">Deep teal</li>
+        <li style="--sample:var(--principle-discovery)">Ochre</li>
+        <li style="--sample:var(--principle-application)">Mexican pink</li>
+        <li style="--sample:var(--principle-transmission)">Carmine</li>
+        <li style="--sample:var(--ink)">Ink</li>
+        <li style="--sample:var(--subtle)">Muted grey</li>
+      </ul>
+    </figcaption>
+  </figure>
+  <figure class="palette-study palette-dark">
+    <img id="study-dark" src="assets/geometry/mosaic-dark.svg" width="384" height="384" alt="The same sixteen paths appear in jade, turquoise and gold on alternating dark green squares.">
+    <figcaption>
+      <h3>Obsidian and Turquoise</h3>
+      <p>In dark mode, the ground recedes and the eye can follow a single stroke. I associate this quieter view with contemplation and the close reading of an argument.</p>
+      <ul class="colour-key" aria-label="Dark theme palette">
+        <li style="--sample:var(--paper)">Obsidian</li>
+        <li style="--sample:var(--ink)">Parchment</li>
+        <li style="--sample:var(--principle-knowledge)">Turquoise</li>
+        <li style="--sample:var(--principle-discovery)">Muted gold</li>
+        <li style="--sample:var(--principle-application)">Muted pink</li>
+        <li style="--sample:var(--principle-transmission)">Warm copper</li>
+        <li style="--sample:var(--accent)">Jade</li>
+        <li style="--sample:var(--subtle)">Pale sage</li>
+        <li style="--sample:var(--principle-panel)">Panel green</li>
+        <li style="--sample:var(--rule)">Border green</li>
+      </ul>
+    </figcaption>
+  </figure>
+</div>
+```
+
+## Stone, pigment and the colour plane
+
+At Mitla in Oaxaca, geometric bands called *grecas* run along the walls of Zapotec buildings. Archaeologist Nelly M. Robles García describes different ways of making them. In some friezes, small fitted stones form each turn. Elsewhere a larger block carries a whole stretch of carving. What I take from this Mesoamerican architecture is the relationship between a small unit and a larger design. The paths on this site are contemporary drawings made for its square grid. [INAH’s account of Mitla](https://lugares.inah.gob.mx/en/node/5594)
+
+Mexican modernism offers another way to compose with simple forms. In Luis Barragán’s Gilardi House, a yellow passage frames a blue wall at the pool. In the *Torres de Satélite*, Barragán and artist Mathias Goeritz composed a public sculpture from five triangular prisms. On a much smaller scale, the solid fields on the homepage let a change of colour mark the passage from one kind of mathematical work to another. [Gilardi House](https://barragan-foundation.org/works/list/gilardi-house) · [Torres de Satélite](https://www.barragan-foundation.org/works/list/torres-de-satelite)
+
+I chose limestone and ochre for the warmth of pale stone and earth pigment. Obsidian suggested the dark ground, while jade and turquoise suggested strokes that would remain distinct against it. These material names describe how I chose the screen colours.
+
+## Four ways to read a mark
+
+I use one geometric mark for each part of my scientific practice. Its outline stays the same when the theme changes, so a reader can recognise the section by shape as well as by colour.
+
+### Knowledge — Understanding {#knowledge .design-principle}
+
+The nested squares share a centre. I read them from the outside in, like successive definitions bringing a question into focus. Deep teal gives the mark weight on cream, and turquoise keeps its fine inner square visible on obsidian. [Mathematical Notes](notes/index.qmd) · [Knowledge in the credo](philosophy.qmd#knowledge)
+
+### Discovery — Exploration {#discovery .design-principle}
+
+The nested diamonds set a familiar square on its point. That shift of perspective is what I look for in a research question. Ochre catches the eye in the light palette. Muted gold picks out the same shape in the dark. [Research](research/index.qmd) · [Discovery in the credo](philosophy.qmd#discovery)
+
+### Application — Transformation {#application .design-principle}
+
+Two stepped parallel paths turn together. I think of following a mathematical model alongside its computation, checking at each step that one still answers to the other. Mexican pink gives those steps energy, and muted pink carries that association into dark mode. [Projects](projects/index.qmd) · [Application in the credo](philosophy.qmd#application)
+
+### Transmission — Contribution {#transmission .design-principle}
+
+Four connections lead from one centre to different corners. A proof can travel that way when readers take it into their own work. I chose carmine and warm copper for the warmth I want an explanation to extend to its reader. [Teaching](teaching.qmd) · [Transmission in the credo](philosophy.qmd#transmission)
+
+## How the mosaic is built {#mosaic-construction}
+
+Each drawing is a $384\times384$ square made of sixteen $96\times96$ tiles. The two files use the same five paths, named `key`, `terrace`, `turn`, `return` and `fold`. The first tile uses this SVG path for `key`.
+
+```text
+M-6 78H15V15H81V63H34V34H62V47H49
+```
+
+The pen starts at $(-6,78)$, just outside the tile. Each `H` moves it to a new horizontal coordinate and each `V` to a new vertical coordinate. A ten-unit stroke gives the line its width. The square boundary clips the overhang, so the line appears to enter from the edge.
+
+Number the rows and columns from 1 to 4, starting at the upper left. For row $r$ and column $c$, let $a=(48,48)$ be the local centre and $t=(96(c-1),96(r-1))$ the tile’s offset. One clockwise quarter turn acts on a displacement by $R(x,y)=(-y,x)$ in SVG coordinates, where $y$ increases downwards. A point $p$ on the chosen path lands at
+
+$$
+p' = t + a + R^k(p-a).
+$$
+
+Here $k$ is the quarter-turn count recorded for that tile. Four turns bring every point back, so $R^{k+4}=R^k$. Turn counts add modulo four. This is a rotational symmetry of the square boundary. Within that boundary an asymmetric path can look quite different after a single turn.
+
+Repetition also appears in the colour of the dark ground. Tiles with $(r+c)\bmod 2=0$ share one green, and the others share a second. The ground therefore repeats every two tiles along a row or column. Each SVG records the path, turn and stroke colour separately for each tile. For example, the `key` in row 4, column 3 is the first tile’s path after two quarter turns.
+
+```{=html}
+<div id="tile-inspector" hidden>
+  <h3>Inspect a tile</h3>
+  <fieldset class="tile-controls">
+    <legend class="visually-hidden">Choose a tile in the two mosaics</legend>
+    <label>Row <select name="row"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+    <label>Column <select name="column"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+  </fieldset>
+  <div role="status" aria-atomic="true">
+    <div class="tile-pair">
+      <div><svg class="tile-crop" aria-hidden="true"><image/></svg><strong>Light tile</strong><span class="tile-colours"></span></div>
+      <div><svg class="tile-crop" aria-hidden="true"><image/></svg><strong>Dark tile</strong><span class="tile-colours"></span></div>
+    </div>
+    <p id="tile-transform"></p>
+    <code id="tile-path"></code>
+  </div>
+</div>
+<script src="assets/mosaic-inspector.js" defer></script>
+```
+
+## Ink, paint and transmission
+
+*[In tlilli, in tlapalli]{lang="nah"}* — *the black ink, the red paint* — is a Nahuatl expression attested as a metaphor for writings, including painted manuscripts. I chose it because a mark can carry knowledge to someone who never met its author. On this site the four marks give that thought a practical form. A reader can follow a question from a definition to an experiment, then carry what they learned into an explanation of their own. The four principles are my personal reading of scientific work. [Nahuatl Dictionary](https://nahuatl.wired-humanities.org/content/tlilli-tlapalli) · [The continuous intellectual cycle](philosophy.qmd#intellectual-cycle)
+
+## References and acknowledgements
+
+- Nelly M. Robles García, Centro INAH Oaxaca. Stone assembly and relief carving in the friezes of Mitla. [An Examination of Mitla’s Architecture](https://lugares.inah.gob.mx/en/node/5594)
+- Barragan Foundation. The architectural archive documents the gallery and pool at Gilardi House and the collaboration with Goeritz at Ciudad Satélite. [Gilardi House](https://barragan-foundation.org/works/list/gilardi-house) · [Torres de Satélite](https://www.barragan-foundation.org/works/list/torres-de-satelite)
+- University of Oregon, *Online Nahuatl Dictionary*. The headword includes manuscript attestations and their scholarly translations. [In tlilli in tlapalli](https://nahuatl.wired-humanities.org/content/tlilli-tlapalli)
+- Eric W. Weisstein, *MathWorld*, on the rotation group of a square, and the W3C specification for the drawing commands used here. [Group](https://mathworld.wolfram.com/Group.html) · [SVG paths](https://www.w3.org/TR/SVG2/paths.html)
+
+The two mosaics and four principle marks are original vector drawings from this website. The tile viewer enlarges details of those same drawings.

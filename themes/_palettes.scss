@@ -1,0 +1,32 @@
+// Shared by the native Quarto themes and the two fixed paper samples.
+$modernism: (
+  paper: #FBF8EE,
+  ink: #181E1C,
+  subtle: #5E5C56,
+  rule: #E7D7BA,
+  principle-knowledge: #285F60,
+  principle-discovery: #D8A03F,
+  principle-application: #A52E57,
+  principle-transmission: #862F2A
+);
+$obsidian-palette: (
+  paper: #181E1C,
+  ink: #F0E8D8,
+  subtle: #B8C9BF,
+  rule: #42544B,
+  accent: #8CBDA5,
+  principle-panel: #232D28,
+  principle-knowledge: #659D99,
+  principle-discovery: #BBA16F,
+  principle-application: #D07896,
+  principle-transmission: #D5AD82
+);
+
+@mixin palette-tokens($palette) {
+  @each $token, $colour in $palette {
+    --#{$token}: #{$colour};
+  }
+}
+
+.palette-light { @include palette-tokens($modernism); }
+.palette-dark { @include palette-tokens($obsidian-palette); }

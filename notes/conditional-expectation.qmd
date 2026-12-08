@@ -1,0 +1,47 @@
+---
+title: Conditional expectation
+principles: [knowledge, transmission]
+description: "What information survives when you know which group an outcome belongs to, but cannot see the outcome itself?"
+---
+
+::: {.lede}
+A fair die is rolled behind a screen. You learn only whether the result is in the lower or upper half. What number would you use to predict the roll?
+:::
+
+## Start with the information
+
+Let $(\Omega,\mathcal F,\mathbb P)$ be a probability space. Assume $X$ is real-valued and integrable, so $\mathbb E[|X|]<\infty$. A sub-$\sigma$-algebra $\mathcal G\subseteq\mathcal F$ represents the events we can distinguish from the information available.
+
+A conditional expectation of $X$ given $\mathcal G$ is an integrable, $\mathcal G$-measurable random variable $Y$ such that, for every $A\in\mathcal G$,
+
+$$
+\int_A Y\,d\mathbb P=\int_A X\,d\mathbb P.
+$$
+
+Measurability says that the observed information determines $Y$. The integral identity says that the prediction preserves the total contribution of $X$ on each observable event. Together these properties determine $Y$ up to equality almost surely. We write $Y=\mathbb E[X\mid\mathcal G]$.
+
+## The die behind the screen
+
+Take $\Omega=\{1,2,3,4,5,6\}$ with all subsets measurable and each outcome of probability $1/6$. Let $X(\omega)=\omega$. Write $L=\{1,2,3\}$ and $H=\{4,5,6\}$. The observation reveals which group occurred, giving $\mathcal G=\{\varnothing,L,H,\Omega\}$.
+
+| Observed event | Possible rolls | Conditional mean |
+|:---------------|:---------------|-----------------:|
+| Lower half     | 1, 2, 3        | 2                |
+| Upper half     | 4, 5, 6        | 5                |
+
+: Predictions for a fair die after observing its group.
+
+The answer is a random variable. It takes the value $2$ on $L$ and $5$ on $H$. To check the defining identity on $L$, compute
+
+$$
+\int_L Y\,d\mathbb P = 2\cdot\tfrac{3}{6}
+= \tfrac{1+2+3}{6} = \int_L X\,d\mathbb P.
+$$
+
+The same calculation on $H$ gives $5/2$ on each side. Adding the two identities verifies the condition on $\Omega$, and both integrals on the empty set are zero.
+
+## Change what is visible
+
+If the screen hides even the group, the prediction is the constant $7/2$. If the screen is removed, the prediction is the roll itself. The die has the same distribution in all three experiments. What changes is the collection of events the observer can distinguish.
+
+[All mathematical notes](index.qmd)

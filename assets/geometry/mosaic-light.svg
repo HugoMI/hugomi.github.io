@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 384 384" aria-hidden="true" focusable="false">
+  <defs>
+    <clipPath id="tile"><rect width="96" height="96"/></clipPath>
+    <path id="key" d="M-6 78H15V15H81V63H34V34H62V47H49" stroke-width="10"/>
+    <path id="terrace" d="M-20 89H14V69H34V49H54V29H74V9H105
+      M-20 119H32V87H52V67H72V47H92V27H105" stroke-width="9"/>
+    <path id="turn" d="M-5 77H20V59H38V41H56V14H81V58H61V76H42V97" stroke-width="11"/>
+    <path id="return" d="M-5 19H75V77H21V40H55V56H41 M-5 96H95V-5" stroke-width="9"/>
+    <path id="fold" d="M-5 14H82V101 M-5 36H60V101 M-5 58H38V101 M-5 80H16V101" stroke-width="10"/>
+  </defs>
+  <g transform="translate(0 0)">
+    <rect width="96" height="96" fill="#285F60"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#FBF8EE">
+      <use href="#key" transform="rotate(0 48 48)"/>
+    </g>
+  </g>
+  <g transform="translate(96 0)">
+    <rect width="96" height="96" fill="#D8A03F"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#862F2A">
+      <use href="#terrace" transform="rotate(90 48 48)"/>
+    </g>
+  </g>
+  <g transform="translate(192 0)">
+    <rect width="96" height="96" fill="#A52E57"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#E7D7BA">
+      <use href="#turn" transform="rotate(180 48 48)"/>
+    </g>
+  </g>
+  <g transform="translate(288 0)">
+    <rect width="96" height="96" fill="#E7D7BA"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#285F60">
+      <use href="#fold" transform="rotate(0 48 48)"/>
+    </g>
+  </g>
+  <g transform="translate(0 96)">
+    <rect width="96" height="96" fill="#E7D7BA"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#862F2A">
+      <use href="#return" transform="rotate(270 48 48)"/>
+    </g>
+  </g>
+  <g transform="translate(96 96)">
+    <rect width="96" height="96" fill="#A52E57"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#FBF8EE">
+      <use href="#key" transform="rotate(90 48 48)"/>
+    </g>
+  </g>
+  <g transform="translate(192 96)">
+    <rect width="96" height="96" fill="#285F60"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#D8A03F">
+      <use href="#fold" transform="rotate(180 48 48)"/>
+    </g>
+  </g>
+  <g transform="translate(288 96)">
+    <rect width="96" height="96" fill="#862F2A"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#E7D7BA">
+      <use href="#terrace" transform="rotate(0 48 48)"/>
+    </g>
+  </g>
+  <g transform="translate(0 192)">
+    <rect width="96" height="96" fill="#285F60"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#E7D7BA">
+      <use href="#terrace" transform="rotate(180 48 48)"/>
+    </g>
+  </g>
+  <g transform="translate(96 192)">
+    <rect width="96" height="96" fill="#D8A03F"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#285F60">
+      <use href="#fold" transform="rotate(90 48 48)"/>
+    </g>
+  </g>
+  <g transform="translate(192 192)">
+    <rect width="96" height="96" fill="#FBF8EE"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#A52E57">
+      <use href="#return" transform="rotate(90 48 48)"/>
+    </g>
+  </g>
+  <g transform="translate(288 192)">
+    <rect width="96" height="96" fill="#285F60"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#FBF8EE">
+      <use href="#key" transform="rotate(270 48 48)"/>
+    </g>
+  </g>
+  <g transform="translate(0 288)">
+    <rect width="96" height="96" fill="#A52E57"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#E7D7BA">
+      <use href="#fold" transform="rotate(270 48 48)"/>
+    </g>
+  </g>
+  <g transform="translate(96 288)">
+    <rect width="96" height="96" fill="#E7D7BA"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#862F2A">
+      <use href="#turn" transform="rotate(0 48 48)"/>
+    </g>
+  </g>
+  <g transform="translate(192 288)">
+    <rect width="96" height="96" fill="#862F2A"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#D8A03F">
+      <use href="#key" transform="rotate(180 48 48)"/>
+    </g>
+  </g>
+  <g transform="translate(288 288)">
+    <rect width="96" height="96" fill="#D8A03F"/>
+    <g clip-path="url(#tile)" fill="none" stroke="#285F60">
+      <use href="#terrace" transform="rotate(270 48 48)"/>
+    </g>
+  </g>
+</svg>

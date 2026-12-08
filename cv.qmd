@@ -1,0 +1,35 @@
+---
+title: Curriculum vitae
+description: "Academic and professional experience, with the full CV and both theses available to download."
+filters:
+  - filters/public-cv.lua
+---
+
+::: {.lede}
+{{< var owner.name >}} · Applied mathematics, stochastic processes and computation.
+:::
+
+::: {.public-cv}
+The downloadable CV is currently unavailable.
+:::
+
+## Qualifications
+
+MSc in Applied Mathematics
+:   ETH Zürich · Awarded September 2026
+
+BSc in Mathematics, with honours
+:   UNAM · Awarded August 2023
+
+BSc in Chemical Engineering, with honours
+:   UNAM · Awarded March 2017
+
+## Theses
+
+- [Download the master’s thesis (PDF, English)](documents/masters-thesis.pdf){download="Hugo-Martinez-Ibarra-Masters-Thesis.pdf"} — Generating paths of finite-state stochastic processes. ETH Zürich, 2025.
+- [Download the bachelor’s thesis (PDF, Spanish)](documents/bachelors-thesis.pdf){download="Hugo-Martinez-Ibarra-Bachelors-Thesis.pdf"} — Analytical and probabilistic descriptions of the fractional Laplacian. UNAM, 2023.
+
+## Experience
+
+My CV includes financial due diligence work at Deloitte Mexico, mathematics teaching in Mexico City and Zürich, and a publication on synthetic financial time series. [Professional background](about.qmd#work-with-data) · [Teaching](teaching.qmd) · [Publication](research/index.qmd#publication)
+

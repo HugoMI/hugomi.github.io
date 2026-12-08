@@ -1,0 +1,10 @@
+---
+title: Contact
+description: "Public contact details and academic profiles."
+---
+
+::: {.lede}
+For questions about my research, teaching or professional work, contact me on [LinkedIn](https://www.linkedin.com/in/hugo-mi27/).
+:::
+
+You can also find me on [GitHub](https://github.com/HugoMI).

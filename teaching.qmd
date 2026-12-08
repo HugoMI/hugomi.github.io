@@ -1,0 +1,21 @@
+---
+title: Teaching
+description: "Teaching and learning resources in mathematics."
+---
+
+::: {.lede}
+Can a linear map stretch some directions and leave others fixed? Starting with a question like this gives an abstract definition somewhere to land.
+:::
+
+## Linear Algebra II at ETH Zürich
+
+In spring 2026 I led exercise sessions and marked homework for mathematics and physics undergraduates. One question ties together several topics from the course. When can we choose a basis in which a linear map acts by scaling each coordinate? Eigenvectors give candidate directions, and normal forms describe what happens when there are too few independent eigenvectors to form a basis.
+
+## Mathematics tutoring at UNAM
+
+In 2020 I tutored first- and second-year students in the Faculty of Sciences. They came from actuarial science, mathematics and computer science, bringing questions from calculus, linear algebra, probability and ordinary differential equations.
+
+## A worked example
+
+Suppose someone rolls a fair die and tells you only whether the number is in the lower or upper half. What is the average roll given that information? This note works through both possible reports and connects the calculation to the definition. [Conditional expectation](notes/conditional-expectation.qmd)
+

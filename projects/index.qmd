@@ -1,0 +1,30 @@
+---
+title: Projects
+principle-entries:
+  - anchor: generating-long-financial-time-series
+    title: Generating long financial time series
+    principles: [application, discovery]
+  - anchor: finite-state-paths
+    title: Finite-state paths
+    principles: [discovery, application]
+description: "Computational questions in generative modelling, financial time series and finite-state processes."
+---
+
+::: {.lede}
+Two modelling problems with a shared question. What should it mean for two collections of paths to look alike?
+:::
+
+::: {.contribution-heading entry="generating-long-financial-time-series"}
+:::
+
+Shuffle a series of daily returns and every individual return survives, but a turbulent week can disappear. This was the evaluation problem behind my semester project at ETH Zürich. How could I tell whether a generator had learned the order and persistence of market movements?
+
+I studied a conditional Wasserstein GAN that uses path signatures to summarise an ordered sequence. My journal article compared it with TransFusion, a transformer-based diffusion model, and with a GARCH volatility benchmark. I evaluated the statistical behaviour of synthetic stock-price series longer than 700 time steps. In those experiments the signature-based model best reproduced several observed features of the data. [Publication details](../research/index.qmd#publication)
+
+::: {.contribution-heading entry="finite-state-paths"}
+:::
+
+I tested the same generative procedure on two systems with just two states. In an alternating renewal process, the time since the last switch helps predict the next one. In the second experiment, the observable was the sign of Brownian motion. Its history carries information about future signs, even though each observation records only which side of zero the path occupies.
+
+I used Monte Carlo simulation for the renewal process and a particle filter for the Brownian example. To check the generated paths, I compared pairs of states at different times and measured how often the state persisted. The Brownian example also tested the limits of the method, since its sign process falls outside the path-regularity assumptions of the convergence result. [Master’s thesis and mathematical results](../research/index.qmd#generative-models-for-finite-state-processes)
+

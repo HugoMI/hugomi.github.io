@@ -1,0 +1,25 @@
+---
+title: Mathematical Notes
+description: "Short mathematical articles with explicit assumptions and worked examples."
+listing:
+  id: note-index
+  contents: [./conditional-expectation.qmd]
+  type: default
+  fields: [title, description]
+  sort: title
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {.lede}
+A place to work through a definition, ask what its assumptions buy us, and test it on an example small enough to calculate by hand.
+:::
+
+## Notes
+
+::: {#note-index}
+:::
+
+::: {.margin-motto}
+[In tlilli, in tlapalli]{lang="nah"} · The black ink, the red paint.
+:::

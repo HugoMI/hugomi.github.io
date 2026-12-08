@@ -1,0 +1,35 @@
+/*-- scss:defaults --*/
+@import "palettes";
+$obsidian: map-get($obsidian-palette, paper);
+$parchment: map-get($obsidian-palette, ink);
+$muted: map-get($obsidian-palette, subtle);
+$jade: map-get($obsidian-palette, accent);
+$turquoise: map-get($obsidian-palette, principle-knowledge);
+$gold: map-get($obsidian-palette, principle-discovery);
+$pink: map-get($obsidian-palette, principle-application);
+$panel: map-get($obsidian-palette, principle-panel);
+$border: map-get($obsidian-palette, rule);
+$clay: map-get($obsidian-palette, principle-transmission);
+$body-bg: $obsidian;
+$body-color: $parchment;
+$link-color: $jade;
+$border-color: $border;
+$navbar-bg: $obsidian;
+$navbar-fg: $parchment;
+$navbar-hl: $jade;
+$font-family-sans-serif: "Source Sans 3", "Segoe UI", sans-serif;
+$font-family-monospace: "JetBrains Mono", Consolas, monospace;
+$headings-font-family: "STIX Two Text", Georgia, serif;
+
+/*-- scss:rules --*/
+:root {
+  @include palette-tokens($obsidian-palette);
+  --philosophy: #{$clay};
+  --button-bg: #{$jade};
+  --button-ink: #{$obsidian};
+  --discovery-ink: var(--principle-discovery);
+  --on-principle: #{$parchment};
+  --on-discovery: #{$parchment};
+  --motto-bg: #{$panel};
+  --motto-fg: #{$clay};
+}
